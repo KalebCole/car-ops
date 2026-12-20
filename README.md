@@ -1,12 +1,16 @@
 ![car-ops banner](assets/banner.svg)
 
-`car-ops` runs in Claude Code, Grok Build, Codex, and T3 Code, so you can keep a local-first workflow where profile data stays on your machine and every external action stays approval gated.
+**car-ops: AI car-buying agent.**
+
+Runs in your CLI. Your data, your machine.
+
+It scouts listings, checks VINs, compares insurance and 5-year TCO, and drafts OTD offers. You press Send.
 
 ## Install
 
-- **Direct plugin install:** use this repo as a standalone plugin package for Claude Code, Grok Build, Codex, and T3 Code with `skills/*/SKILL.md` and root `plugin.json` metadata. Claude Code also reads `.claude-plugin/plugin.json`.
-- **MCP config files:** keep the bundled presets in `.mcp.json`, `.cursor/mcp.json` (Grok Build), `.codex/config.toml`, and `docs/mcp/t3-code-settings.snippet.json`.
-- **Clone and run:** use the Quick start commands below for local execution.
+- **Plugin install:** add this repo as a plugin in your CLI agent. It ships root `plugin.json` metadata and `skills/*/SKILL.md`.
+- **MCP configs:** bundled presets for supported hosts live in the repo. See `docs/mcp/SETUP.md`.
+- **Clone and run:** use the Quick start commands below.
 
 ## Quick start
 
@@ -56,7 +60,7 @@ Sticker price rarely tells the whole story once insurance enters the picture. `c
 
 ## MCP setup and fallbacks
 
-Portable MCP configs are included for Claude Code, Grok Build, Codex, and T3 Code. Check `docs/mcp/SETUP.md` for connector setup, environment variables, and no-connector fallback workflows.
+Portable MCP configs are included for supported CLI agents. Check `docs/mcp/SETUP.md` for connector setup, environment variables, and no-connector fallback workflows.
 
 ## Privacy and approval rules
 
