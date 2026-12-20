@@ -1,0 +1,31 @@
+{
+  "filters": {
+    "drivetrain": "AWD",
+    "mpg_min": 30,
+    "body_style": ["suv", "crossover"],
+    "price_max": 38000,
+    "mileage_max": 70000,
+    "radius_miles": 100,
+    "zip": "98101",
+    "year_min": 2019
+  },
+  "sources": {
+    "cars.com": { "enabled": true },
+    "carmax": { "enabled": true },
+    "carvana": { "enabled": true },
+    "dealers": { "enabled": true },
+    "facebook": { "enabled": false }
+  },
+  "dealers": {
+    "northwest-motors": {
+      "name": "Northwest Motors",
+      "website": "https://example.com/northwest-motors",
+      "platform": "dealer"
+    },
+    "city-auto-center": {
+      "name": "City Auto Center",
+      "website": "https://example.com/city-auto-center",
+      "platform": "dealer"
+    }
+  }
+}
