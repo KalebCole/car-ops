@@ -1,0 +1,29 @@
+# Private local buyer and driver profiles (never commit PII)
+driver-profile.local.json
+car-spec.md
+profile.yaml
+private/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and generated lead artifacts
+*.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+data/*.sqlite
+data/*.db
+data/leads.json
+data/hot-leads.json
+data/price-history.json
+scripts/inventory-results.json
+
+# Node and build artifacts
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
