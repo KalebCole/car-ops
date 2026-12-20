@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1200" width="820" height="1200" font-family="'Patrick Hand', 'Architects Daughter', 'Segoe Print', 'Bradley Hand', cursive, sans-serif" role="img" aria-label="car-ops Sequential Workflow Diagram">
+  <defs>
+    <pattern id="tldrawGreenHatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#099268" stroke-width="1.4" stroke-opacity="0.22"/>
+      <line x1="5" y1="0" x2="5" y2="10" stroke="#099268" stroke-width="0.9" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="820" height="1200" rx="14" fill="#FAFBF9"/>
+
+  <text x="200" y="34" text-anchor="middle" fill="#6C757D" font-size="15" letter-spacing="0.6">Workflow Steps</text>
+  <text x="588" y="34" text-anchor="middle" fill="#099268" font-size="15" letter-spacing="0.6">Generated Artifacts</text>
+
+  
+      <line x1="200" y1="204" x2="200" y2="238" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 230 L 200 239 L 206 230" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="200" y1="384" x2="200" y2="392" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 384 L 200 393 L 206 384" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="200" y1="538" x2="200" y2="552" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 544 L 200 553 L 206 544" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="200" y1="698" x2="200" y2="712" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 704 L 200 713 L 206 704" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="200" y1="858" x2="200" y2="866" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 858 L 200 867 L 206 858" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="200" y1="1012" x2="200" y2="1020" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 194 1012 L 200 1021 L 206 1012" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <line x1="265.6" y1="100.0" x2="432.0" y2="76.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 424.1 82.2 L 432.0 76.0 L 422.7 72.3" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="52" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="52" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="82" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">car-spec.md</text>
+    
+  
+      <line x1="273.0" y1="132.0" x2="432.0" y2="132.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 137.0 L 432.0 132.0 L 423.3 127.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="108" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="108" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="138" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">driver-profile.local.json</text>
+    
+  
+      <line x1="265.6" y1="164.0" x2="432.0" y2="188.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 422.7 191.7 L 432.0 188.0 L 424.1 181.8" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="164" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="164" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="194" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">portals.yml</text>
+    
+  
+      <line x1="273.0" y1="312.0" x2="432.0" y2="312.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 317.0 L 432.0 312.0 L 423.3 307.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="288" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="288" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="318" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">shortlist.db</text>
+    
+  
+      <line x1="273.0" y1="466.0" x2="432.0" y2="466.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 471.0 L 432.0 466.0 L 423.3 461.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="442" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="442" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="472" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">vin-reports.md</text>
+    
+  
+      <line x1="273.0" y1="626.0" x2="432.0" y2="626.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 631.0 L 432.0 626.0 L 423.3 621.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="602" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="602" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="632" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">tco-rankings.md</text>
+    
+  
+      <line x1="273.0" y1="786.0" x2="432.0" y2="786.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 791.0 L 432.0 786.0 L 423.3 781.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="762" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="762" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="792" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">dealer-threads.md</text>
+    
+  
+      <line x1="273.0" y1="940.0" x2="432.0" y2="940.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 945.0 L 432.0 940.0 L 423.3 935.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="916" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="916" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="946" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">negotiation-strategy.md</text>
+    
+  
+      <line x1="273.0" y1="1094.0" x2="432.0" y2="1094.0" stroke="#099268" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 423.3 1099.0 L 432.0 1094.0 L 423.3 1089.0" fill="none" stroke="#099268" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+  
+      <rect x="438" y="1070" width="300" height="48" rx="6" fill="#F2FBF6"/>
+      <rect x="438" y="1070" width="300" height="48" rx="6" fill="url(#tldrawGreenHatch)" stroke="#099268" stroke-width="2.2"/>
+      <text x="588" y="1100" text-anchor="middle" fill="#085C42" font-size="17" font-weight="700">test-drives.ics</text>
+    
+  
+      <circle cx="200" cy="132" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="124" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">1.</text>
+        <text x="200" y="146" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">car-onboarding</text>
+      
+    
+      <circle cx="200" cy="312" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="304" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">2.</text>
+        <text x="200" y="326" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">car-portal-scout</text>
+      
+    
+      <circle cx="200" cy="466" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="458" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">3.</text>
+        <text x="200" y="480" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">vin-history-check</text>
+      
+    
+      <circle cx="200" cy="626" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="592" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">4.</text>
+        <text x="200" y="612" text-anchor="middle" fill="#1A1A1A" font-size="15.5" font-weight="700">tco-and-insurance-</text>
+        <text x="200" y="631" text-anchor="middle" fill="#1A1A1A" font-size="15.5" font-weight="700">ranker</text>
+        <text x="200" y="651" text-anchor="middle" fill="#495057" font-size="12">(multi-carrier quotes</text>
+        <text x="200" y="666" text-anchor="middle" fill="#495057" font-size="12">+ 5-year TCO)</text>
+      
+    
+      <circle cx="200" cy="786" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="768" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">5.</text>
+        <text x="200" y="790" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">dealer-outreach-</text>
+        <text x="200" y="810" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">monitor</text>
+      
+    
+      <circle cx="200" cy="940" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="932" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">6.</text>
+        <text x="200" y="954" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">otd-negotiator</text>
+      
+    
+      <circle cx="200" cy="1094" r="68" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2"/>
+      
+        <text x="200" y="1086" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">7.</text>
+        <text x="200" y="1108" text-anchor="middle" fill="#1A1A1A" font-size="16" font-weight="700">test-drive-scheduler</text>
+      
+    
+</svg>
