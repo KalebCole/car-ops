@@ -1,6 +1,6 @@
 ![car-ops banner](assets/banner.svg)
 
-**car-ops: The agent that will buy you your car with the best possible deal.**
+**car-ops: an open-source agent for buying your next car.**
 
 Runs in your CLI. Your data, your machine.
 
