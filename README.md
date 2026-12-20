@@ -1,6 +1,6 @@
 ![car-ops banner](assets/banner.svg)
 
-**car-ops: AI car-buying agent.**
+**car-ops: The agent that will buy you your car with the best possible deal.**
 
 Runs in your CLI. Your data, your machine.
 
