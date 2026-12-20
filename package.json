@@ -1,0 +1,16 @@
+{
+  "name": "car-ops",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "bash -lc 'set -euo pipefail; tests=(scripts/__tests__/*.test.mjs); if [ -d insurance/__tests__ ]; then tests+=(insurance/__tests__/*.test.mjs); fi; node --test \"${tests[@]}\"'",
+    "check:no-emdash": "node scripts/check-no-emdash.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  }
+}
