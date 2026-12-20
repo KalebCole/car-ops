@@ -22,6 +22,47 @@ test('normalizeQuote infers source type and computes missing premiums', () => {
   assert.equal(normalized.sixMonthPremium, 620);
 });
 
+test('normalizeQuote rejects negative premium values', () => {
+  assert.throws(
+    () => normalizeQuote({
+      vin: 'VIN123',
+      carrier: 'progressive',
+      sixMonthPremium: -10
+    }),
+    /sixMonthPremium must be a non-negative number/
+  );
+
+  assert.throws(
+    () => normalizeQuote({
+      vin: 'VIN123',
+      carrier: 'geico',
+      annualPremium: -1
+    }),
+    /annualPremium must be a non-negative number/
+  );
+});
+
+test('normalizeQuote parses boolean string values safely', () => {
+  const falseValues = ['false', '0', 'no'];
+  for (const value of falseValues) {
+    const quote = normalizeQuote({
+      vin: 'VIN123',
+      carrier: 'progressive',
+      annualPremium: 1200,
+      bundledWithRentersOrHome: value
+    });
+    assert.equal(quote.bundledWithRentersOrHome, false);
+  }
+
+  const trueQuote = normalizeQuote({
+    vin: 'VIN123',
+    carrier: 'progressive',
+    annualPremium: 1200,
+    bundledWithRentersOrHome: 'yes'
+  });
+  assert.equal(trueQuote.bundledWithRentersOrHome, true);
+});
+
 test('buildCarrierComparisonTable finds lowest annual and six-month rates', () => {
   const quotes = [
     { vin: 'A', carrier: 'progressive', annualPremium: 1700, sixMonthPremium: 850 },
@@ -55,6 +96,34 @@ test('computeFiveYearTco returns itemized five-year totals', () => {
   assert.equal(tco.breakdown.fiveYearMaintenance, 4500);
   assert.equal(tco.breakdown.fiveYearRegistration, 1100);
   assert.equal(tco.breakdown.totalFiveYearTco, 44100);
+});
+
+test('computeFiveYearTco validates writtenOTD and cost assumptions', () => {
+  assert.throws(
+    () => computeFiveYearTco(
+      { vin: 'VIN123', writtenOTD: 'abc' },
+      { vin: 'VIN123', carrier: 'progressive', annualPremium: 1400 },
+      {
+        annualFuelOrCharging: 1300,
+        annualMaintenance: 900,
+        annualRegistration: 220
+      }
+    ),
+    /vehicle\.writtenOTD must be a finite non-negative number/
+  );
+
+  assert.throws(
+    () => computeFiveYearTco(
+      { vin: 'VIN123', writtenOTD: 22000 },
+      { vin: 'VIN123', carrier: 'progressive', annualPremium: 1400 },
+      {
+        annualFuelOrCharging: -1,
+        annualMaintenance: 900,
+        annualRegistration: 220
+      }
+    ),
+    /assumptions\.annualFuelOrCharging must be a finite non-negative number/
+  );
 });
 
 test('rankVehiclesByFiveYearTco sorts vehicles by total cost ascending', () => {

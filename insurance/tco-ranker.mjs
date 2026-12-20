@@ -7,6 +7,14 @@ function toMoney(value) {
   })}`;
 }
 
+function parseNonNegativeNumber(value, fieldName) {
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed) || parsed < 0) {
+    throw new Error(`${fieldName} must be a finite non-negative number.`);
+  }
+  return parsed;
+}
+
 function getLowestQuotePerVin(quotes) {
   const grouped = new Map();
   for (const raw of quotes) {
@@ -80,11 +88,20 @@ export function computeFiveYearTco(vehicle, lowestQuote, assumptions) {
     throw new Error('assumptions are required.');
   }
 
-  const writtenOTD = Number(vehicle.writtenOTD);
-  const annualInsurance = Number(lowestQuote.annualPremium);
-  const annualFuelOrCharging = Number(assumptions.annualFuelOrCharging ?? 0);
-  const annualMaintenance = Number(assumptions.annualMaintenance ?? 0);
-  const annualRegistration = Number(assumptions.annualRegistration ?? 0);
+  const writtenOTD = parseNonNegativeNumber(vehicle.writtenOTD, 'vehicle.writtenOTD');
+  const annualInsurance = parseNonNegativeNumber(lowestQuote.annualPremium, 'lowestQuote.annualPremium');
+  const annualFuelOrCharging = parseNonNegativeNumber(
+    assumptions.annualFuelOrCharging ?? 0,
+    'assumptions.annualFuelOrCharging'
+  );
+  const annualMaintenance = parseNonNegativeNumber(
+    assumptions.annualMaintenance ?? 0,
+    'assumptions.annualMaintenance'
+  );
+  const annualRegistration = parseNonNegativeNumber(
+    assumptions.annualRegistration ?? 0,
+    'assumptions.annualRegistration'
+  );
 
   const parts = {
     writtenOTD,
@@ -124,16 +141,16 @@ export function rankVehiclesByFiveYearTco(vehicles, quotes, defaultAssumptions =
     }
 
     const assumptions = {
-      annualFuelOrCharging: Number(vehicle.annualFuelOrCharging ?? defaultAssumptions.annualFuelOrCharging ?? 0),
-      annualMaintenance: Number(vehicle.annualMaintenance ?? defaultAssumptions.annualMaintenance ?? 0),
-      annualRegistration: Number(vehicle.annualRegistration ?? defaultAssumptions.annualRegistration ?? 0)
+      annualFuelOrCharging: vehicle.annualFuelOrCharging ?? defaultAssumptions.annualFuelOrCharging ?? 0,
+      annualMaintenance: vehicle.annualMaintenance ?? defaultAssumptions.annualMaintenance ?? 0,
+      annualRegistration: vehicle.annualRegistration ?? defaultAssumptions.annualRegistration ?? 0
     };
 
     const result = computeFiveYearTco(
       {
         ...vehicle,
         vin,
-        writtenOTD: Number(vehicle.writtenOTD)
+        writtenOTD: vehicle.writtenOTD
       },
       quoteStats.lowestAnnual,
       assumptions

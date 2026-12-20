@@ -44,6 +44,33 @@ function toNumberOrNull(value) {
   return Number.isFinite(number) ? number : null;
 }
 
+function parseBooleanValue(value) {
+  if (typeof value === 'boolean') {
+    return value;
+  }
+
+  if (typeof value === 'number') {
+    if (value === 1) {
+      return true;
+    }
+    if (value === 0) {
+      return false;
+    }
+  }
+
+  if (typeof value === 'string') {
+    const normalized = value.trim().toLowerCase();
+    if (['true', '1', 'yes', 'y'].includes(normalized)) {
+      return true;
+    }
+    if (['false', '0', 'no', 'n', ''].includes(normalized)) {
+      return false;
+    }
+  }
+
+  return Boolean(value);
+}
+
 function inferSourceType(carrier) {
   if (MANUAL_BROKER_CARRIERS.has(carrier)) {
     return 'manual_broker';
@@ -141,6 +168,14 @@ export function normalizeQuote(rawQuote) {
     throw new Error('Quote must include sixMonthPremium or annualPremium.');
   }
 
+  if (sixMonthPremium !== null && sixMonthPremium < 0) {
+    throw new Error('Quote sixMonthPremium must be a non-negative number.');
+  }
+
+  if (annualPremium !== null && annualPremium < 0) {
+    throw new Error('Quote annualPremium must be a non-negative number.');
+  }
+
   const computedSixMonthPremium = sixMonthPremium ?? annualPremium / 2;
   const computedAnnualPremium = annualPremium ?? sixMonthPremium * 2;
 
@@ -162,7 +197,7 @@ export function normalizeQuote(rawQuote) {
     sixMonthPremium: Number(computedSixMonthPremium.toFixed(2)),
     annualPremium: Number(computedAnnualPremium.toFixed(2)),
     coverageTier: isNonEmptyString(rawQuote.coverageTier) ? rawQuote.coverageTier.trim() : 'standard',
-    bundledWithRentersOrHome: Boolean(rawQuote.bundledWithRentersOrHome),
+    bundledWithRentersOrHome: parseBooleanValue(rawQuote.bundledWithRentersOrHome),
     quotedAt: date.toISOString(),
     notes: isNonEmptyString(rawQuote.notes) ? rawQuote.notes.trim() : ''
   };

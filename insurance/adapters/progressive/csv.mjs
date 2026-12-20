@@ -29,20 +29,81 @@ export function toCsv(quoteRows) {
 }
 
 export function parseCsv(csvText) {
-  const lines = csvText.split(/\r?\n/).filter(Boolean);
-  if (lines.length === 0) {
+  if (!csvText) {
     return [];
   }
 
-  const header = lines[0].split(',').map((value) => value.trim());
-  return lines.slice(1).map((line) => {
-    const values = line.split(',');
-    const row = {};
-    for (let i = 0; i < header.length; i += 1) {
-      row[header[i]] = values[i] ?? '';
+  const rows = [];
+  let currentRow = [];
+  let currentField = '';
+  let insideQuotes = false;
+
+  for (let index = 0; index < csvText.length; index += 1) {
+    const character = csvText[index];
+
+    if (insideQuotes) {
+      if (character === '"') {
+        const nextCharacter = csvText[index + 1];
+        if (nextCharacter === '"') {
+          currentField += '"';
+          index += 1;
+        } else {
+          insideQuotes = false;
+        }
+      } else {
+        currentField += character;
+      }
+      continue;
     }
-    return row;
-  });
+
+    if (character === '"') {
+      insideQuotes = true;
+      continue;
+    }
+
+    if (character === ',') {
+      currentRow.push(currentField);
+      currentField = '';
+      continue;
+    }
+
+    if (character === '\n') {
+      currentRow.push(currentField);
+      rows.push(currentRow);
+      currentRow = [];
+      currentField = '';
+      continue;
+    }
+
+    if (character === '\r') {
+      continue;
+    }
+
+    currentField += character;
+  }
+
+  const hasRemainingField = currentField.length > 0;
+  const hasRemainingRow = currentRow.length > 0;
+  if (hasRemainingField || hasRemainingRow) {
+    currentRow.push(currentField);
+    rows.push(currentRow);
+  }
+
+  if (rows.length === 0) {
+    return [];
+  }
+
+  const [headerRow, ...dataRows] = rows;
+  const header = headerRow.map((value) => value.trim());
+  return dataRows
+    .filter((row) => row.some((value) => value !== ''))
+    .map((row) => {
+      const parsed = {};
+      for (let i = 0; i < header.length; i += 1) {
+        parsed[header[i]] = row[i] ?? '';
+      }
+      return parsed;
+    });
 }
 
 export async function readQuoteCsv(path) {

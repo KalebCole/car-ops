@@ -33,6 +33,7 @@ export async function quoteWithProgressive(options = {}) {
     vin,
     profilePath,
     annualPremiumEstimate,
+    dryRun = false,
     headless = true
   } = options;
 
@@ -47,7 +48,8 @@ export async function quoteWithProgressive(options = {}) {
       page,
       profile,
       vin,
-      annualPremiumEstimate
+      annualPremiumEstimate,
+      dryRun
     }),
     { maxAttempts: 2, waitMs: 400 }
   ));
@@ -59,7 +61,7 @@ export async function runCli(inputArgs = argv.slice(2)) {
   const args = parseArgs(inputArgs);
 
   if (args.help || !args.vin) {
-    console.log(`Progressive adapter\n\nUsage:\n  node insurance/adapters/progressive/index.mjs --vin <VIN> [--profile <path>] [--annual-premium-estimate <number>] [--headed]\n`);
+    console.log(`Progressive adapter\n\nUsage:\n  node insurance/adapters/progressive/index.mjs --vin <VIN> [--profile <path>] [--annual-premium-estimate <number>] [--dry-run] [--headed]\n`);
     return { exitCode: args.help ? 0 : 1 };
   }
 
@@ -67,6 +69,7 @@ export async function runCli(inputArgs = argv.slice(2)) {
     vin: args.vin,
     profilePath: args.profile,
     annualPremiumEstimate: args['annual-premium-estimate'],
+    dryRun: Boolean(args['dry-run']),
     headless: !args.headed
   });
 
@@ -75,8 +78,14 @@ export async function runCli(inputArgs = argv.slice(2)) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  runCli().catch((error) => {
-    console.error(error.message || error);
-    process.exitCode = 1;
-  });
+  runCli()
+    .then((result) => {
+      if (result && typeof result.exitCode === 'number' && result.exitCode !== 0) {
+        process.exitCode = result.exitCode;
+      }
+    })
+    .catch((error) => {
+      console.error(error.message || error);
+      process.exitCode = 1;
+    });
 }
