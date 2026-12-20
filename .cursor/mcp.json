@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "gmail": {
+      "command": "npx",
+      "args": ["-y", "@gongrzhe/server-gmail-autoauth-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "${env:GOOGLE_OAUTH_CREDENTIALS}",
+        "GOOGLE_OAUTH_TOKEN": "${env:GOOGLE_OAUTH_TOKEN}"
+      }
+    },
+    "google-calendar": {
+      "command": "npx",
+      "args": ["-y", "@cocal/google-calendar-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "${env:GOOGLE_OAUTH_CREDENTIALS}",
+        "GOOGLE_OAUTH_TOKEN": "${env:GOOGLE_OAUTH_TOKEN}"
+      }
+    }
+  }
+}
