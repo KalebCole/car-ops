@@ -1,13 +1,13 @@
 # MCP setup
 
-This project ships portable MCP presets for Claude Code, Cursor, Codex, and T3 Code.
+This project ships portable MCP presets for Claude Code, Grok Build, Codex, and T3 Code.
 All configs use environment placeholders or host env passthrough only, so no secrets are committed.
 
 ## Included servers
 
 - `@playwright/mcp` for interactive browser scouting and carrier-agnostic quoting.
 - `@gongrzhe/server-gmail-autoauth-mcp` for Gmail workflows.
-- `@cocal/google-calendar-mcp` for scheduling workflows.
+- `@cocal/google-calendar-mcp` for optional scheduling workflows used in v0.0.2 flows.
 
 ## 1) Playwright MCP
 
@@ -39,7 +39,7 @@ Set these variables in your shell profile or runtime environment:
 Then use the provided config files:
 
 - `/.mcp.json`
-- `/.cursor/mcp.json`
+- `/.cursor/mcp.json` (Grok Build)
 - `/.codex/config.toml`
 - `/docs/mcp/t3-code-settings.snippet.json`
 

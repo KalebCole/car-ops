@@ -1,10 +1,16 @@
-# car-ops
-
 ![car-ops banner](assets/banner.svg)
 
-Buying a car usually means juggling dozens of dealer tabs, vague out-the-door quotes, and surprise insurance costs. `car-ops` hands that legwork to your agent in Claude Code, Cursor, Codex, or T3 Code.
+**car-ops: AI car-buying agent.**
 
-It scouts listings, checks VINs and recalls, compares real insurance quotes inside a 5-year total cost of ownership (TCO) model, tracks dealer replies, preps out-the-door (OTD) offers, and schedules test drives. Your personal details stay in a gitignored local file on your machine, and nothing gets emailed, submitted, paid, or booked without your explicit approval.
+Runs in your CLI. Your data, your machine.
+
+It scouts listings, checks VINs, compares insurance and 5-year TCO, and drafts OTD offers. You press Send.
+
+## Install
+
+- **Plugin install:** add this repo as a plugin in your CLI agent. It ships root `plugin.json` metadata and `skills/*/SKILL.md`.
+- **MCP configs:** bundled presets for supported hosts live in the repo. See `docs/mcp/SETUP.md`.
+- **Clone and run:** use the Quick start commands below.
 
 ## Quick start
 
@@ -27,16 +33,9 @@ Keep `driver-profile.local.json` local and gitignored.
 
 ![car-ops workflow diagram](assets/workflow-diagram.svg)
 
-A typical run moves through six steps:
+The diagram above captures the full run flow and how the skills connect from intake through offer negotiation.
 
-1. Scout listings and build a shortlist.
-2. Decode VINs and check open recalls.
-3. Pull insurance quotes and rank candidates by 5-year TCO.
-4. Send dealer outreach after your approval on each message.
-5. Build and negotiate out-the-door (OTD) offers.
-6. Schedule test drives and calendar holds.
-
-## Skills (1 + 6)
+## Skills (1 + 5)
 
 | Skill | What it does |
 | --- | --- |
@@ -46,7 +45,6 @@ A typical run moves through six steps:
 | `tco-and-insurance-ranker` | Ranks cars by 5-year TCO using real insurance quotes plus fuel and maintenance estimates. |
 | `dealer-outreach-monitor` | Tracks dealer outreach, replies, and when to follow up. |
 | `otd-negotiator` | Builds out-the-door negotiation bundles and pauses for your approval before sending. |
-| `test-drive-scheduler` | Finds open windows, sets reminders, and coordinates test-drive calendar holds. |
 
 ## Insurance quotes and 5-year TCO
 
@@ -58,11 +56,11 @@ Sticker price rarely tells the whole story once insurance enters the picture. `c
 
 ## Automations
 
-`car-ops` ships with 8 platform-agnostic automations. See `docs/automations.md` for the full list.
+`car-ops` ships with 7 platform-agnostic automations. See `docs/automations.md` for the full list.
 
 ## MCP setup and fallbacks
 
-Portable MCP configs are included for Claude Code, Cursor, Codex, and T3 Code. Check `docs/mcp/SETUP.md` for connector setup, environment variables, and no-connector fallback workflows.
+Portable MCP configs are included for supported CLI agents. Check `docs/mcp/SETUP.md` for connector setup, environment variables, and no-connector fallback workflows.
 
 ## Privacy and approval rules
 

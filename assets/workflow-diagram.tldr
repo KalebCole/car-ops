@@ -207,35 +207,6 @@
       "typeName": "shape"
     },
     {
-      "x": 132,
-      "y": 1026,
-      "rotation": 0,
-      "isLocked": false,
-      "opacity": 1,
-      "meta": {},
-      "id": "shape:step-7",
-      "type": "geo",
-      "props": {
-        "w": 136,
-        "h": 136,
-        "geo": "ellipse",
-        "color": "black",
-        "labelColor": "black",
-        "fill": "solid",
-        "dash": "draw",
-        "size": "s",
-        "font": "draw",
-        "text": "7.\ntest-drive-scheduler",
-        "align": "middle",
-        "verticalAlign": "middle",
-        "growY": 0,
-        "url": ""
-      },
-      "parentId": "page:car-ops-workflow",
-      "index": "a08",
-      "typeName": "shape"
-    },
-    {
       "x": 200,
       "y": 204,
       "rotation": 0,
@@ -403,40 +374,6 @@
       },
       "parentId": "page:car-ops-workflow",
       "index": "a0d",
-      "typeName": "shape"
-    },
-    {
-      "x": 200,
-      "y": 1012,
-      "rotation": 0,
-      "isLocked": false,
-      "opacity": 1,
-      "meta": {},
-      "id": "shape:spine-arrow-6",
-      "type": "arrow",
-      "props": {
-        "dash": "draw",
-        "size": "m",
-        "fill": "none",
-        "color": "black",
-        "labelColor": "black",
-        "bend": 0,
-        "start": {
-          "x": 0,
-          "y": 0
-        },
-        "end": {
-          "x": 0,
-          "y": 8
-        },
-        "arrowheadStart": "none",
-        "arrowheadEnd": "arrow",
-        "text": "",
-        "labelPosition": 0.5,
-        "font": "draw"
-      },
-      "parentId": "page:car-ops-workflow",
-      "index": "a0e",
       "typeName": "shape"
     },
     {
@@ -941,69 +878,6 @@
       },
       "parentId": "page:car-ops-workflow",
       "index": "a0u",
-      "typeName": "shape"
-    },
-    {
-      "x": 438,
-      "y": 1070,
-      "rotation": 0,
-      "isLocked": false,
-      "opacity": 1,
-      "meta": {},
-      "id": "shape:artifact-9",
-      "type": "geo",
-      "props": {
-        "w": 300,
-        "h": 48,
-        "geo": "rectangle",
-        "color": "green",
-        "labelColor": "green",
-        "fill": "pattern",
-        "dash": "draw",
-        "size": "s",
-        "font": "draw",
-        "text": "test-drives.ics",
-        "align": "middle",
-        "verticalAlign": "middle",
-        "growY": 0,
-        "url": ""
-      },
-      "parentId": "page:car-ops-workflow",
-      "index": "a0v",
-      "typeName": "shape"
-    },
-    {
-      "x": 273,
-      "y": 1094,
-      "rotation": 0,
-      "isLocked": false,
-      "opacity": 1,
-      "meta": {},
-      "id": "shape:artifact-arrow-9",
-      "type": "arrow",
-      "props": {
-        "dash": "draw",
-        "size": "m",
-        "fill": "none",
-        "color": "green",
-        "labelColor": "green",
-        "bend": 0,
-        "start": {
-          "x": 0,
-          "y": 0
-        },
-        "end": {
-          "x": 159,
-          "y": 0
-        },
-        "arrowheadStart": "none",
-        "arrowheadEnd": "arrow",
-        "text": "",
-        "labelPosition": 0.5,
-        "font": "draw"
-      },
-      "parentId": "page:car-ops-workflow",
-      "index": "a0w",
       "typeName": "shape"
     }
   ]

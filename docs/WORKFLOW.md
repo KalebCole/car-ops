@@ -42,13 +42,11 @@ Provide a repeatable, evidence-driven process from search setup through purchase
 3. Keep all negotiation in writing.
 4. Draft counters and follow-ups with approval before send.
 
-## Phase 6: Scheduling and decision
+## Phase 6: Offer decision and close
 
-1. Propose test-drive or pickup slots.
-2. Create calendar hold or `.ics` fallback after approval.
-3. Use pre-visit checklist for validation.
-4. Record post-visit notes and adjust rankings.
-5. Close search and stop automations after final decision.
+1. Use a final validation checklist before accepting an offer.
+2. Record decision notes and adjust rankings.
+3. Close search and stop automations after final decision.
 
 ## Approval checkpoints
 
