@@ -2,6 +2,12 @@
 
 `car-ops` runs in Claude Code, Cursor, Codex, and T3 Code, so you can keep a local-first workflow where profile data stays on your machine and every external action stays approval gated.
 
+## Install
+
+- **Direct plugin install:** use this repo as a standalone plugin package for Claude Code, Cursor, Codex, and T3 Code with `skills/*/SKILL.md` and root `plugin.json` metadata. Claude Code also reads `.claude-plugin/plugin.json`.
+- **MCP config files:** keep the bundled presets in `.mcp.json`, `.cursor/mcp.json`, `.codex/config.toml`, and `docs/mcp/t3-code-settings.snippet.json`.
+- **Clone and run:** use the Quick start commands below for local execution.
+
 ## Quick start
 
 ```bash
@@ -23,9 +29,9 @@ Keep `driver-profile.local.json` local and gitignored.
 
 ![car-ops workflow diagram](assets/workflow-diagram.svg)
 
-The diagram above captures the full run flow and how the skills connect from intake through scheduling.
+The diagram above captures the full run flow and how the skills connect from intake through offer negotiation.
 
-## Skills (1 + 6)
+## Skills (1 + 5)
 
 | Skill | What it does |
 | --- | --- |
@@ -35,7 +41,6 @@ The diagram above captures the full run flow and how the skills connect from int
 | `tco-and-insurance-ranker` | Ranks cars by 5-year TCO using real insurance quotes plus fuel and maintenance estimates. |
 | `dealer-outreach-monitor` | Tracks dealer outreach, replies, and when to follow up. |
 | `otd-negotiator` | Builds out-the-door negotiation bundles and pauses for your approval before sending. |
-| `test-drive-scheduler` | Finds open windows, sets reminders, and coordinates test-drive calendar holds. |
 
 ## Insurance quotes and 5-year TCO
 
@@ -47,7 +52,7 @@ Sticker price rarely tells the whole story once insurance enters the picture. `c
 
 ## Automations
 
-`car-ops` ships with 8 platform-agnostic automations. See `docs/automations.md` for the full list.
+`car-ops` ships with 7 platform-agnostic automations. See `docs/automations.md` for the full list.
 
 ## MCP setup and fallbacks
 

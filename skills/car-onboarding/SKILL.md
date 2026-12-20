@@ -48,7 +48,7 @@ Detect connected MCP tools and only set up what is missing.
 
 ## Automation selection
 
-Present the 8 recommended automations from `docs/automations.md` and ask the user which to enable now.
+Present the 7 recommended automations from `docs/automations.md` and ask the user which to enable now.
 Record each choice and any approval preferences.
 
 ## Handoff rule

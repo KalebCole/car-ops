@@ -7,7 +7,7 @@ All configs use environment placeholders or host env passthrough only, so no sec
 
 - `@playwright/mcp` for interactive browser scouting and carrier-agnostic quoting.
 - `@gongrzhe/server-gmail-autoauth-mcp` for Gmail workflows.
-- `@cocal/google-calendar-mcp` for scheduling workflows.
+- `@cocal/google-calendar-mcp` for optional scheduling workflows used in v0.0.2 flows.
 
 ## 1) Playwright MCP
 

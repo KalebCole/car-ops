@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "car-ops",
+  "version": "0.0.1",
+  "description": "Local-first agent workflow for car search, quote ranking, and OTD negotiation with explicit approval gates.",
+  "author": {
+    "name": "Kaleb Cole",
+    "url": "https://github.com/KalebCole"
+  },
+  "repository": "https://github.com/KalebCole/car-ops",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "cars",
+    "buying",
+    "insurance",
+    "negotiation"
+  ]
+}

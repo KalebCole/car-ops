@@ -1,6 +1,6 @@
 # Recommended automations
 
-This document defines eight platform-agnostic automations for a car search workflow. Each automation includes trigger conditions, actions, and approval gates.
+This document defines seven platform-agnostic automations for a car search workflow. Each automation includes trigger conditions, actions, and approval gates.
 
 ## 1) Portal scan and diff
 
@@ -59,16 +59,7 @@ This document defines eight platform-agnostic automations for a car search workf
   - generate leverage summary for next counter
 - Approval gate: none for analysis; required before sending counter text
 
-## 7) Pre-visit reminder
-
-- Trigger: scheduled test drive or pickup within 24 hours
-- Actions:
-  - send checklist summary to user
-  - include required documents and verification items
-  - attach latest quote and negotiation notes
-- Approval gate: optional user preference; no external send required
-
-## 8) End of search
+## 7) End of search
 
 - Trigger: user marks a purchase decision as complete
 - Actions:
