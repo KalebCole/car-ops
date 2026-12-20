@@ -1,0 +1,28 @@
+# Portable MCP config for Codex CLI.
+# Uses environment placeholders only. Do not commit credentials.
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest"]
+startup_timeout_sec = 20
+tool_timeout_sec = 180
+
+[mcp_servers.gmail]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-gmail"]
+startup_timeout_sec = 20
+tool_timeout_sec = 180
+
+[mcp_servers.gmail.env]
+GOOGLE_OAUTH_CREDENTIALS = "${GOOGLE_OAUTH_CREDENTIALS}"
+GOOGLE_OAUTH_TOKEN = "${GOOGLE_OAUTH_TOKEN}"
+
+[mcp_servers.google_calendar]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-google-calendar"]
+startup_timeout_sec = 20
+tool_timeout_sec = 180
+
+[mcp_servers.google_calendar.env]
+GOOGLE_OAUTH_CREDENTIALS = "${GOOGLE_OAUTH_CREDENTIALS}"
+GOOGLE_OAUTH_TOKEN = "${GOOGLE_OAUTH_TOKEN}"
