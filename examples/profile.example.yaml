@@ -1,0 +1,37 @@
+search:
+  region: "[region]"
+  radius_miles: 100
+  portals:
+    - carsdotcom
+    - autotrader
+    - carmax
+  include_facebook_marketplace: false
+
+preferences:
+  body_styles:
+    - "[style]"
+  drivetrain:
+    - "[drivetrain]"
+  powertrain:
+    - "[type]"
+  max_mileage: 60000
+  max_age_years: 6
+
+insurance:
+  shop_carriers:
+    - geico
+    - state_farm
+    - liberty_mutual
+    - usaa
+    - insurify
+    - the_zebra
+  bundle_preference: renters
+
+workflow:
+  auto_enable:
+    - portal_scan_and_diff
+    - dealer_reply_watcher
+  require_approval_for:
+    - paid_reports
+    - outbound_messages
+    - personal_data_submission
