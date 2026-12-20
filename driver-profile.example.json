@@ -1,0 +1,37 @@
+{
+  "driver": {
+    "fullName": "Alex Driver",
+    "dateOfBirth": "1990-01-15",
+    "zip": "98101",
+    "email": "buyer+cars@example.com",
+    "drivingRecord": {
+      "atFaultAccidentsLast5Years": 0,
+      "movingViolationsLast5Years": 0,
+      "duiHistory": false,
+      "coverageLapseLast12Months": false
+    }
+  },
+  "coverage": {
+    "bodilyInjury": "100/300",
+    "propertyDamage": "100",
+    "uninsuredMotorist": "100/300",
+    "comprehensiveDeductible": 500,
+    "collisionDeductible": 500,
+    "rentalReimbursement": true,
+    "roadsideAssistance": true,
+    "rentersBundle": true
+  },
+  "carriersToShop": [
+    "progressive",
+    "geico",
+    "state_farm",
+    "liberty_mutual",
+    "usaa",
+    "insurify",
+    "the_zebra",
+    "manual_broker"
+  ],
+  "notes": {
+    "localProfileFile": "Use driver-profile.local.json for real personal data. Keep that file gitignored."
+  }
+}

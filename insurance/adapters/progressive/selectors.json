@@ -1,0 +1,111 @@
+{
+  "_description": "Progressive auto quote form selectors (progressive.com/auto/). Updated 2026-03-01 from live form mapping.",
+  "_last_updated": "2026-03-01",
+  "_flow": "Start (NameEdit) → AddressEdit → VehiclesAllEdit → VehiclesNew → DriversAllEdit → DriversAddPniDetails → FinalDetails → Bundling → Rates",
+
+  "start": {
+    "_page": "/Quote/NameEdit",
+    "first_name": { "primary": "First name", "fallbacks": ["First Name", "first name"] },
+    "last_name": { "primary": "Last name", "fallbacks": ["Last Name", "last name"] },
+    "dob": { "primary": "Date of birth", "fallbacks": ["DOB", "date of birth", "Birth date"] },
+    "email": { "primary": "Email address", "fallbacks": ["Email", "email address", "E-mail"] },
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "address": {
+    "_page": "/Quote/AddressEdit",
+    "street": { "primary": "Street address", "fallbacks": ["Address", "Street Address", "Home address"] },
+    "city": { "primary": "City", "fallbacks": ["city"] },
+    "state": { "primary": "State", "fallbacks": ["state"] },
+    "zip": { "primary": "ZIP", "fallbacks": ["ZIP Code", "Zip Code", "zip"] },
+    "start_quote": { "primary": "Ok, start my quote", "fallbacks": ["Start my quote", "Continue", "Get a Quote"] }
+  },
+
+  "vehicles_all": {
+    "_page": "/Quote/VehiclesAllEdit",
+    "add_own": { "primary": "No, I'll add my own", "fallbacks": ["Add my own", "I'll add my own", "No"] },
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "vehicle_new": {
+    "_page": "/Quote/VehiclesAllEdit/VehiclesNew",
+    "vin_option": { "primary": "Or enter by VIN", "fallbacks": ["Enter by VIN", "enter by VIN", "Use VIN", "I have my VIN"] },
+    "vin_input": { "primary": "Vehicle Identification Number (VIN)", "fallbacks": ["VIN", "Enter VIN", "vin"] },
+    "primary_use": { "primary": "Primary use", "fallbacks": ["primary use", "Use"] },
+    "primary_use_personal": { "primary": "Personal (to/from work or school, errands, pleasure)", "fallbacks": ["Personal", "Commute", "commute"] },
+    "own_or_lease": { "primary": "Own or lease?", "fallbacks": ["Own or lease", "Ownership"] },
+    "own_or_lease_own": { "primary": "Own", "fallbacks": ["I own it", "Owned"] },
+    "how_long_owned": { "primary": "How long have you had this vehicle?", "fallbacks": ["How long owned", "Vehicle ownership duration"] },
+    "how_long_less_1mo": { "primary": "Less than 1 month", "fallbacks": ["Less than a month", "< 1 month"] },
+    "tracking_device_no": { "primary": "No", "fallbacks": ["no"] },
+    "save_vehicle": { "primary": "Save vehicle", "fallbacks": ["Save", "save vehicle"] },
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "driver_details": {
+    "_page": "/Quote/DriversAllEdit/DriversAddPniDetails",
+    "gender_male": { "primary": "Male", "fallbacks": ["male", "M"] },
+    "marital_status": { "primary": "Marital status", "fallbacks": ["marital status"] },
+    "marital_single": { "primary": "Single", "fallbacks": ["single"] },
+    "education": { "primary": "Highest level of education", "fallbacks": ["Education", "education"] },
+    "education_bachelors": { "primary": "Bachelors or Associate degree", "fallbacks": ["Bachelor", "Bachelors", "Associate or Bachelor"] },
+    "residence": { "primary": "Primary residence", "fallbacks": ["Residence", "residence"] },
+    "residence_rent": { "primary": "Rent", "fallbacks": ["I rent", "Renter", "rent"] },
+    "license_status": { "primary": "U.S. License status", "fallbacks": ["License status", "license status"] },
+    "license_valid": { "primary": "Valid", "fallbacks": ["Active", "valid"] },
+    "years_licensed": { "primary": "Years licensed", "fallbacks": ["years licensed"] },
+    "years_licensed_3plus": { "primary": "3 years or more", "fallbacks": ["3+ years", "More than 3 years"] },
+    "accidents_no": { "primary": "No", "fallbacks": ["no"] },
+    "tickets_yes": { "primary": "Yes", "fallbacks": ["yes"] },
+    "violation_type": { "primary": "Describe incident", "fallbacks": ["incident", "Incident type"] },
+    "violation_speeding": { "primary": "Speeding 19 MPH or less over speed limit", "fallbacks": ["Speeding", "speeding"] },
+    "violation_timeframe": { "primary": "When did this happen", "fallbacks": ["timeframe", "When"] },
+    "violation_within_3yr": { "primary": "Within the last 3 years", "fallbacks": ["Last 3 years", "Within last 3 years"] },
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "drivers_all": {
+    "_page": "/Quote/DriversAllEdit",
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "final_details": {
+    "_page": "/Quote/AdditionalDetails",
+    "has_insurance_no": { "primary": "No", "fallbacks": ["no"] },
+    "recent_insurance_no": { "primary": "No", "fallbacks": ["no"] },
+    "progressive_non_auto_no": { "primary": "No", "fallbacks": ["no"] },
+    "progressive_auto_no": { "primary": "No", "fallbacks": ["no"] },
+    "residents": { "primary": "How many residents live in the home?", "fallbacks": ["Residents", "residents"] },
+    "residents_1": { "primary": "1", "fallbacks": [] },
+    "residence_duration": { "primary": "How long have you lived at your current residence?", "fallbacks": ["Current residence", "residence duration"] },
+    "residence_more_1yr": { "primary": "More than 1 year", "fallbacks": ["1+ years", "More than a year"] },
+    "motorcycle_no": { "primary": "No", "fallbacks": ["no"] },
+    "continue": { "primary": "Continue", "fallbacks": ["Next"] }
+  },
+
+  "bundling": {
+    "_page": "/Quote/XSell",
+    "auto_only": { "primary": "Continue with just Auto", "fallbacks": ["Just Auto", "Continue with auto", "Skip"] }
+  },
+
+  "rates": {
+    "_page": "/Quote/Rates",
+    "basic_tab": { "primary": "Basic", "fallbacks": ["basic"] },
+    "choice_tab": { "primary": "Choice", "fallbacks": ["choice"] },
+    "recommended_tab": { "primary": "Recommended", "fallbacks": ["recommended"] },
+    "custom_tab": { "primary": "Custom", "fallbacks": ["custom"] },
+    "edit_liability": { "primary": "Edit coverage Liability (BI/PD)", "fallbacks": ["Edit Liability", "Liability"] },
+    "edit_uim_bi": { "primary": "Edit coverage Underinsured Motorist BI", "fallbacks": ["Edit UIM BI", "Underinsured Motorist BI"] },
+    "edit_pip": { "primary": "Edit coverage Personal Injury Protection", "fallbacks": ["Edit PIP", "Personal Injury Protection"] },
+    "edit_comprehensive": { "primary": "Edit coverage", "fallbacks": ["Edit Comprehensive", "Comprehensive"] },
+    "edit_collision": { "primary": "Edit coverage", "fallbacks": ["Edit Collision", "Collision"] },
+    "update": { "primary": "Update", "fallbacks": ["Recalculate", "Update quote", "Apply"] },
+    "finish_buy": { "primary": "Finish & Buy", "fallbacks": ["Finish and Buy", "Buy Now", "Purchase"] }
+  },
+
+  "quote_summary": {
+    "total_premium": { "primary": "pay in full", "fallbacks": ["Pay in full", "6-month premium", "Total premium"] },
+    "monthly_amount": { "primary": "monthly payments", "fallbacks": ["per month", "/mo", "monthly"] },
+    "quote_number": { "primary": "Quote #", "fallbacks": ["Quote number", "QUOTE #", "Confirmation"] }
+  }
+}
