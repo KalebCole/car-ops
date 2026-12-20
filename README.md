@@ -66,7 +66,7 @@ Portable MCP configs are included for Claude Code, Cursor, Codex, and T3 Code. C
 
 ## Privacy and approval rules
 
-- `driver-profile.local.json` stays gitignored and never leaves your machine.
+- `driver-profile.local.json` stays gitignored on your machine and is never committed. Quote flows only submit the fields you approve to carrier sites.
 - Project templates contain zero hardcoded personal data.
 - Facebook Marketplace workflows are off by default.
 - Human approval is required before any dealer send, form submit, paid report, or calendar hold.
