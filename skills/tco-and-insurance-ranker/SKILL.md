@@ -54,6 +54,7 @@ For each VIN, produce one combined quote table with:
 
 Compute five-year TCO per VIN using:
 - Purchase price target
+- Optional financing cost when buyer is financing, including interest and loan fees over the selected term
 - Taxes and fees estimate
 - Fuel or charging estimate
 - Maintenance and tire estimate
