@@ -1,13 +1,13 @@
 # MCP setup
 
 This project ships portable MCP presets for Claude Code, Cursor, Codex, and T3 Code.
-All configs use environment placeholders only, so no secrets are committed.
+All configs use environment placeholders or host env passthrough only, so no secrets are committed.
 
 ## Included servers
 
 - `@playwright/mcp` for interactive browser scouting and carrier-agnostic quoting.
-- Gmail MCP for inbox triage, outreach follow-up, and response tracking.
-- Google Calendar MCP for test drive scheduling and reminder coordination.
+- `@gongrzhe/server-gmail-autoauth-mcp` for Gmail workflows.
+- `@cocal/google-calendar-mcp` for scheduling workflows.
 
 ## 1) Playwright MCP
 

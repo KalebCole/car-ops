@@ -14,11 +14,10 @@ cd car-ops
 npm install
 
 # onboarding and local profile setup
-npx car-onboarding
 cp driver-profile.example.json driver-profile.local.json
 
 # verify dry run and tests
-npm run dry-run
+node scripts/car.mjs search --dry-run
 npm test
 ```
 

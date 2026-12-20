@@ -6,7 +6,7 @@
     },
     "gmail": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-gmail"],
+      "args": ["-y", "@gongrzhe/server-gmail-autoauth-mcp"],
       "env": {
         "GOOGLE_OAUTH_CREDENTIALS": "${GOOGLE_OAUTH_CREDENTIALS}",
         "GOOGLE_OAUTH_TOKEN": "${GOOGLE_OAUTH_TOKEN}"
@@ -14,7 +14,7 @@
     },
     "google-calendar": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-google-calendar"],
+      "args": ["-y", "@cocal/google-calendar-mcp"],
       "env": {
         "GOOGLE_OAUTH_CREDENTIALS": "${GOOGLE_OAUTH_CREDENTIALS}",
         "GOOGLE_OAUTH_TOKEN": "${GOOGLE_OAUTH_TOKEN}"
