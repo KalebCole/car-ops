@@ -1,10 +1,6 @@
-# car-ops
-
 ![car-ops banner](assets/banner.svg)
 
-Buying a car usually means juggling dozens of dealer tabs, vague out-the-door quotes, and surprise insurance costs. `car-ops` hands that legwork to your agent in Claude Code, Cursor, Codex, or T3 Code.
-
-It scouts listings, checks VINs and recalls, compares real insurance quotes inside a 5-year total cost of ownership (TCO) model, tracks dealer replies, preps out-the-door (OTD) offers, and schedules test drives. Your personal details stay in a gitignored local file on your machine, and nothing gets emailed, submitted, paid, or booked without your explicit approval.
+`car-ops` runs in Claude Code, Cursor, Codex, and T3 Code, so you can keep a local-first workflow where profile data stays on your machine and every external action stays approval gated.
 
 ## Quick start
 
@@ -27,14 +23,7 @@ Keep `driver-profile.local.json` local and gitignored.
 
 ![car-ops workflow diagram](assets/workflow-diagram.svg)
 
-A typical run moves through six steps:
-
-1. Scout listings and build a shortlist.
-2. Decode VINs and check open recalls.
-3. Pull insurance quotes and rank candidates by 5-year TCO.
-4. Send dealer outreach after your approval on each message.
-5. Build and negotiate out-the-door (OTD) offers.
-6. Schedule test drives and calendar holds.
+The diagram above captures the full run flow and how the skills connect from intake through scheduling.
 
 ## Skills (1 + 6)
 
